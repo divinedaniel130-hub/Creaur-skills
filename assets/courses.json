@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Sample Course: Soap Making",
+    "modules": [
+      {
+        "title": "Module 1: Getting Started",
+        "lessons": [
+          {"title": "Safety and equipment", "video": "PASTE_YOUTUBE_LINK"},
+          {"title": "Choosing ingredients", "video": "PASTE_YOUTUBE_LINK"}
+        ],
+        "quiz": [
+          {
+            "question": "Which of these protect you when handling lye? (choose all)",
+            "options": ["Gloves", "Goggles", "Sandals", "Open flame"],
+            "answers": [0, 1]
+          },
+          {
+            "question": "When mixing lye and water, you should:",
+            "options": ["Add water to lye", "Add lye to water"],
+            "answers": [1]
+          }
+        ]
+      }
+    ]
+  }
+]

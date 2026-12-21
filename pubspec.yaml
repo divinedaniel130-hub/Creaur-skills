@@ -1,0 +1,18 @@
+name: skills_app
+description: Structured hands-on skill courses using YouTube videos.
+publish_to: none
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.4.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  youtube_player_iframe: ^5.2.0
+  shared_preferences: ^2.3.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/courses.json
